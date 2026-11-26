@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="820" fill="#F4F1EA"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#16181C">Ground floor</text>
+<text x="40" y="96" font-size="20" fill="#5A5F66">Example plan. Replace public/floorplans with your house's drawings.</text>
+<rect x="40" y="140" width="420" height="300" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="56" y="176" font-size="22" fill="#16181C">Main room</text>
+<rect x="460" y="140" width="300" height="300" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="476" y="176" font-size="22" fill="#16181C">Foyer</text>
+<rect x="760" y="140" width="400" height="300" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="776" y="176" font-size="22" fill="#16181C">Bar</text>
+<rect x="40" y="440" width="560" height="340" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="56" y="476" font-size="22" fill="#16181C">Dining / coat check</text>
+<rect x="600" y="440" width="560" height="340" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="616" y="476" font-size="22" fill="#16181C">Kitchen</text>
+<circle cx="250" cy="300" r="16" fill="#1E5B3E"/>
+<text x="276" y="307" font-size="19" fill="#1E5B3E">Floor security</text>
+<circle cx="610" cy="230" r="16" fill="#1E5B3E"/>
+<text x="636" y="237" font-size="19" fill="#1E5B3E">Ticket check</text>
+<circle cx="610" cy="380" r="16" fill="#1E5B3E"/>
+<text x="636" y="387" font-size="19" fill="#1E5B3E">Hallway guard</text>
+<circle cx="960" cy="300" r="16" fill="#1E5B3E"/>
+<text x="986" y="307" font-size="19" fill="#1E5B3E">Main bar</text>
+<circle cx="320" cy="610" r="16" fill="#1E5B3E"/>
+<text x="346" y="617" font-size="19" fill="#1E5B3E">Coat check</text>
+<circle cx="880" cy="610" r="16" fill="#1E5B3E"/>
+<text x="906" y="617" font-size="19" fill="#1E5B3E">Punch maker</text>
+</svg>

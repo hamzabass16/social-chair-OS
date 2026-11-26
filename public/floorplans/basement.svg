@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="820" fill="#F4F1EA"/>
+<text x="40" y="60" font-size="34" font-weight="700" fill="#16181C">Basement</text>
+<text x="40" y="96" font-size="20" fill="#5A5F66">Example plan. Replace public/floorplans with your house's drawings.</text>
+<rect x="40" y="140" width="700" height="640" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="56" y="176" font-size="22" fill="#16181C">Dance floor</text>
+<rect x="740" y="140" width="420" height="320" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="756" y="176" font-size="22" fill="#16181C">DJ booth</text>
+<rect x="740" y="460" width="420" height="320" fill="none" stroke="#16181C" stroke-width="4"/>
+<text x="756" y="496" font-size="22" fill="#16181C">Basement bar</text>
+<circle cx="390" cy="460" r="16" fill="#1E5B3E"/>
+<text x="416" y="467" font-size="19" fill="#1E5B3E">Floor security</text>
+<circle cx="950" cy="300" r="16" fill="#1E5B3E"/>
+<text x="976" y="307" font-size="19" fill="#1E5B3E">DJ guard</text>
+<circle cx="950" cy="620" r="16" fill="#1E5B3E"/>
+<text x="976" y="627" font-size="19" fill="#1E5B3E">Basement bar</text>
+</svg>

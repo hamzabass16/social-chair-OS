@@ -1,0 +1,90 @@
+Timestamp,Email Address,First name,Last name,Who invited you?,Total number of guys,Total number of girls,University email,Invited By: ,Total Ticket Price,Discounted Price,Manual Approval,Approval Type
+2026-03-01 17:53:10.464000,,Avery,Ellery,,0,0,avery.ellery280@mail.example.edu,Paul Dempsey,0,,,
+2026-03-01 19:03:44.064000,,Dana,Larkspur,,0,1,dana.larkspur43@mail.example.edu,Felix Garrison,5,,,
+2026-03-01 19:43:40.800000,,Bellamy,Ambrose,,0,1,bellamy.ambrose187@mail.example.edu,Felix Garrison,5,,,
+2026-03-01 19:59:13.056000,,Logan,Underhill,,6,4,logan.underhill971@mail.example.edu,Miles Jarvis,110,,,
+2026-03-01 20:51:57.024000,,Flynn,Emberly,,1,1,flynn.emberly951@mail.example.edu,Noah Carver,20,,Manually Approved,M
+2026-03-02 01:26:55.968000,,Jem,Emberly,,2,0,jem.emberly155@mail.example.edu,Felix Garrison,30,,,
+2026-03-02 10:10:59.520000,,Tatum,Birchall,,0,4,tatum.birchall59@mail.example.edu,Noah Carver,20,,,A
+2026-03-02 11:56:12.768000,,Cove,Stillwater,,1,0,cove.stillwater948@mail.example.edu,Jonah Upton,15,,,
+2026-03-02 12:25:02.496000,,Blake,Vantage,,1,0,blake.vantage841@mail.example.edu,Felix Garrison,15,,,
+2026-03-02 14:34:15.168000,,Dana,Redfield,,1,0,dana.redfield523@mail.example.edu,Grant Barlow,15,,,A
+2026-03-02 23:03:51.264000,,Morgan,Driftwood,,0,4,morgan.driftwood172@mail.example.edu,Felix Garrison,20,,Manually Approved,M
+2026-03-03 10:14:41.568000,,Cove,Quarry,,0,4,cove.quarry868@mail.example.edu,Adam Barlow,20,,Manually Approved,M
+2026-03-03 12:13:27.840000,,Harper,Northcott,,0,5,harper.northcott807@mail.example.edu,Adam Barlow,25,,,A
+2026-03-03 15:00:50.112000,,Dana,Holloway,,2,0,dana.holloway723@mail.example.edu,Sam Upton,30,,,A
+2026-03-03 19:03:45.792000,,Reese,Ambrose,,0,3,reese.ambrose177@mail.example.edu,Nate Jarvis,15,,,A
+2026-03-03 20:49:48.288000,,Wren,Redfield,,2,3,wren.redfield102@mail.example.edu,Jonah Fletcher,45,,Manually Approved,M
+2026-03-03 21:06:06.336000,,Harper,Zellwood,,1,0,harper.zellwood727@mail.example.edu,Jonah Upton,15,,,
+2026-03-03 21:47:32.064000,,Noor,Jessup,,0,1,noor.jessup253@mail.example.edu,Kurt Lowell,5,,Manually Approved,M
+2026-03-03 22:49:22.080000,,Flynn,Dunmore,,1,1,flynn.dunmore991@mail.example.edu,Ray Keller,20,,,A
+2026-03-04 08:50:28.896000,,Umi,Garnett,,0,6,umi.garnett20@mail.example.edu,Ray Keller,30,20.0,Manually Approved,M
+2026-03-04 15:59:25.728000,,Kit,Quarry,,3,1,kit.quarry196@mail.example.edu,Ray Keller,50,,,
+2026-03-04 18:04:11.424000,,Logan,Kingsley,,4,0,logan.kingsley451@mail.example.edu,Jonah Upton,60,,,A
+2026-03-04 18:20:35.520000,,Indie,Driftwood,,1,0,indie.driftwood288@mail.example.edu,Ray Keller,15,,,A
+2026-03-04 20:12:10.656000,,Casey,Thornbury,,1,0,casey.thornbury682@mail.example.edu,Kevin Abbott,15,,Manually Approved,M
+2026-03-04 21:07:18.048000,,Arden,Ellery,,0,1,arden.ellery626@mail.example.edu,Adam Barlow,5,,Manually Approved,M
+2026-03-04 22:47:46.176000,,Blake,Vantage,,2,8,blake.vantage801@mail.example.edu,Jonah Upton,70,,Manually Approved,M
+2026-03-04 23:04:35.328000,,Oakley,Quarry,,0,1,oakley.quarry454@mail.example.edu,Jonah Upton,5,,,A
+2026-03-05 00:14:30.048000,,Jules,Garnett,,0,3,jules.garnett89@mail.example.edu,Cole Dalton,15,,,A
+2026-03-05 00:20:03.552000,,Bellamy,Pemberton,,2,2,bellamy.pemberton947@mail.example.edu,Sam Upton,40,,,A
+2026-03-05 00:41:13.632000,,Jules,Emberly,,1,0,jules.emberly89@mail.example.edu,Sam Upton,15,45.0,Manually Approved,M
+2026-03-05 00:52:08.544000,,Oakley,Kingsley,,1,0,oakley.kingsley534@mail.example.edu,Max Sutton,15,,Manually Approved,M
+2026-03-05 09:27:57.888000,,Casey,Driftwood,,0,2,casey.driftwood722@mail.example.edu,Theo Osborne,10,,,A
+2026-03-05 11:13:42.240000,,Wren,Thornbury,,1,1,wren.thornbury342@mail.example.edu,Cole Dalton,20,,,A
+2026-03-05 11:31:37.056000,,Harper,Fairbanks,,2,3,harper.fairbanks287@mail.example.edu,Adam Barlow,45,,,
+2026-03-05 11:49:42.240000,,Yael,Vantage,,1,0,yael.vantage64@mail.example.edu,Kevin Abbott,15,,,A
+2026-03-05 13:01:10.272000,,Finley,Underhill,,0,8,finley.underhill685@mail.example.edu,Adam Barlow,40,,Manually Approved,M
+2026-03-05 13:08:23.136000,,Tatum,Ellery,,1,1,tatum.ellery739@mail.example.edu,@yourchapterevents Instagram,20,,,A
+2026-03-05 13:25:33.888000,,Oakley,Oakhurst,,1,0,oakley.oakhurst774@mail.example.edu,Theo Osborne,15,,,A
+2026-03-05 13:48:02.592000,,Avery,Vantage,,0,3,avery.vantage320@mail.example.edu,Liam Dempsey,15,,,A
+2026-03-05 13:57:40.608000,,Nico,Garnett,,0,1,nico.garnett759@mail.example.edu,Adam Barlow,5,,,A
+2026-03-05 14:32:56.544000,,Oakley,Redfield,,5,7,oakley.redfield14@mail.example.edu,Felix Garrison,110,,,A
+2026-03-05 15:14:50.784000,,Logan,Inglewood,,5,0,logan.inglewood571@mail.example.edu,Theo Osborne,75,,Manually Approved,M
+2026-03-05 15:46:24.672000,,Blake,Quarry,,1,0,blake.quarry281@mail.example.edu,Jonah Upton,15,,,A
+2026-03-05 16:30:13.824000,,Eden,Ashford,,0,4,eden.ashford964@mail.example.edu,@yourchapterevents Instagram,20,,,A
+2026-03-05 16:33:25.632000,,Finley,Kingsley,,1,0,finley.kingsley925@mail.example.edu,Felix Garrison,15,,,A
+2026-03-05 17:14:31.488000,,Xen,Underhill,,0,1,xen.underhill183@mail.example.edu,@yourchapterevents Instagram,5,,,A
+2026-03-05 18:02:19.968000,,Blake,Inglewood,,2,0,blake.inglewood521@mail.example.edu,Kevin Abbott,30,,Manually Approved,M
+2026-03-05 18:10:43.680000,,Kai,Thornbury,,0,2,kai.thornbury250@mail.example.edu,Ray Keller,10,,,A
+2026-03-05 18:11:41.568000,,Umi,Merriweather,,0,1,umi.merriweather300@mail.example.edu,Jonah Upton,5,,,A
+2026-03-05 18:34:17.184000,,Parker,Calloway,,3,0,parker.calloway775@mail.example.edu,Grant Barlow,45,,,A
+2026-03-05 18:43:55.200000,,Harper,Larkspur,,0,1,harper.larkspur687@mail.example.edu,Adam Barlow,5,,,M
+2026-03-05 19:14:25.152000,,Dana,Kingsley,,1,0,dana.kingsley123@mail.example.edu,Sam Upton,15,,,A
+2026-03-05 19:27:57.312000,,Umi,Zellwood,,0,1,umi.zellwood100@mail.example.edu,Sam Upton,5,,Manually Approved,M
+2026-03-05 19:50:04.416000,,Avery,Fairbanks,,0,5,avery.fairbanks520@mail.example.edu,Dev Sutton,25,,Manually Approved,M
+2026-03-05 20:10:42.528000,,Ellis,Redfield,,1,0,ellis.redfield870@mail.example.edu,Dev Sutton,15,,Manually Approved,M
+2026-03-05 20:28:45.984000,,Xen,Zellwood,,1,2,xen.zellwood543@mail.example.edu,Theo Osborne,25,,,
+2026-03-05 21:58:14.880000,,Vale,Holloway,,0,1,vale.holloway741@mail.example.edu,Jonah Upton,5,,,A
+2026-03-05 21:57:46.368000,,Marlo,Redfield,,1,0,marlo.redfield318@mail.example.edu,Jonah Upton,15,,,A
+2026-03-05 22:05:01.824000,,Gray,Underhill,,5,0,gray.underhill126@mail.example.edu,Jonah Fletcher,75,,Manually Approved,M
+2026-03-05 22:56:33.216000,,Blake,Birchall,,1,0,blake.birchall521@mail.example.edu,Dev Sutton,15,,,A
+2026-03-05 23:05:26.304000,,Vale,Birchall,,0,2,vale.birchall861@mail.example.edu,Ray Keller,10,,,A
+2026-03-06 00:19:54.912000,,Harper,Birchall,,2,0,harp,Max Sutton,30,,,
+2026-03-06 09:07:40.512000,,Kit,Dunmore,,2,0,kit.dunmore396@mail.example.edu,Dev Sutton,30,,,A
+2026-03-06 11:24:36.288000,,Finley,Northcott,,0,1,finl,Leo Corbin,5,,,
+2026-03-06 12:01:30.720000,,Yael,Kingsley,,0,2,yael.kingsley824@mail.example.edu,Grant Barlow,10,,,
+2026-03-06 13:14:13.920000,,Casey,Birchall,,0,3,casey.birchall242@mail.example.edu,Theo Osborne,15,,,A
+2026-03-06 13:14:13.920000,,Cove,Ashford,,1,0,cove.ashford748@mail.example.edu,Kurt Lowell,15,,Manually Approved,M
+2026-03-06 13:15:00.576000,,Greer,Garnett,,0,3,greer.garnett432@mail.example.edu,Ray Keller,15,,,A
+2026-03-06 13:47:18.528000,,Logan,Stillwater,,4,1,logan.stillwater851@mail.example.edu,Kevin Ainsley,65,,,A
+2026-03-06 13:51:41.184000,,Logan,Jessup,,0,1,logan.jessup971@mail.example.edu,@yourchapterevents Instagram,5,,,
+2026-03-06 14:10:11.424000,,Jem,Underhill,,1,0,jem.underhill115@mail.example.edu,@yourchapterevents Instagram,15,,,A
+2026-03-06 14:44:37.248000,,Umi,Oakhurst,,0,1,umi.oakhurst580@mail.example.edu,Sam Upton,5,,,
+2026-03-06 15:11:47.616000,,Eden,Underhill,,0,1,eden.underhill484@mail.example.edu,@yourchapterevents Instagram,5,,,
+2026-03-06 15:44:50.496000,,Oakley,Whitlock,,1,3,oakley.whitlock494@mail.example.edu,Ray Keller,30,,Manually Approved,M
+2026-03-06 15:51:21.024000,,Arden,Ambrose,,2,0,arden.ambrose386@mail.example.edu,Jonah Fletcher,30,,,A
+2026-03-06 16:11:34.944000,,Kit,Fairbanks,,0,1,kit.fairbanks436@mail.example.edu,Jonah Upton,5,,,A
+2026-03-06 17:07:00.480000,,Lane,Vantage,,0,1,lane.vantage37@mail.example.edu,@yourchapterevents Instagram,5,,Manually Approved,M
+2026-03-06 17:07:12.576000,,Arden,Driftwood,,0,2,arden.driftwood346@mail.example.edu,@yourchapterevents Instagram,10,,,A
+2026-03-06 17:15:09.504000,,Avery,Brookes,,1,0,avery.brookes600@mail.example.edu,@yourchapterevents Instagram,15,,,A
+2026-03-06 17:16:23.808000,,Jules,Driftwood,,1,0,jules.driftwood369@mail.example.edu,@yourchapterevents Instagram,15,,,A
+2026-03-06 17:32:51.360000,,Quinn,Driftwood,,0,1,quinn.driftwood376@mail.example.edu,@yourchapterevents Instagram,5,,,A
+2026-03-06 17:41:50.496000,,Cove,Birchall,,2,0,cove.birchall868@mail.example.edu,Kevin Abbott,30,,,A
+2026-03-06 18:20:10.464000,,Zion,Garnett,,2,0,zion.garnett585@mail.example.edu,@yourchapterevents Instagram,30,,,
+2026-03-06 18:21:27.360000,,Casey,Fairbanks,,1,1,casey.fairbanks722@mail.example.edu,Liam Barlow,20,,Manually Approved,M
+2026-03-06 18:25:03.360000,,Xen,Stillwater,,1,1,xen.stillwater343@mail.example.edu,Cole Dalton,20,,,A
+2026-03-06 18:34:19.776000,,Gray,Calloway,,1,0,gray.calloway526@mail.example.edu,Jonah Upton,15,,,A
+2026-03-06 18:37:19.488000,,Reese,Stillwater,,0,2,reese.stillwater777@mail.example.edu,@yourchapterevents Instagram,10,,,A
+2026-03-06 18:44:47.904000,,Jules,Fairbanks,,0,2,jules.fairbanks9@mail.example.edu,@yourchapterevents Instagram,10,,,
+2026-03-06 19:26:28.320000,,Kai,Thornbury,,0,1,kai.thornbury130@mail.example.edu,Cole Dalton,5,,,A

@@ -1,0 +1,369 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────────────────────────────────
+   Institutional iOS. Dark is the primary theme; light is derived from it.
+   Palette and roles are specified in DESIGN.md — change them there first.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  --bg: #16181c;
+  --surface: #1e2126;
+  --surface-2: #262a31;
+  --hairline: #2f343c;
+
+  --text: #f2f0ea;
+  --text-secondary: #9a9aa3;
+  --text-tertiary: #6b6b74;
+
+  --accent: #1e5b3e;
+  --accent-pressed: #17482f;
+  --accent-subtle: #1e5b3e1a;
+  /* Dark green is unreadable as text on graphite; this is the on-dark tint of
+     the same hue, used for accent-coloured labels and icons. */
+  --accent-text: #6aa985;
+
+  --ok: #4a8f6b;
+  --warn: #c9922e;
+  --danger: #c4553f;
+  --info: #4a7290;
+
+  --nav-blur: rgba(22, 24, 28, 0.72);
+
+  color-scheme: dark;
+}
+
+/* Derived light theme. Not wired to a toggle — the app is deliberately dark
+   (used at 9:45 PM in a dark house). Defined so a future chair can enable it. */
+[data-theme="light"] {
+  --bg: #f2f0ea;
+  --surface: #ffffff;
+  --surface-2: #eceae3;
+  --hairline: #d8d5cc;
+
+  --text: #16181c;
+  --text-secondary: #5c5f66;
+  --text-tertiary: #8b8e95;
+
+  --accent: #1e5b3e;
+  --accent-pressed: #17482f;
+  --accent-subtle: #1e5b3e14;
+  --accent-text: #1a5138;
+
+  --ok: #35714f;
+  --warn: #92661a;
+  --danger: #a33d2a;
+  --info: #365a74;
+
+  --nav-blur: rgba(242, 240, 234, 0.72);
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-hairline: var(--hairline);
+
+  --color-text: var(--text);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+
+  --color-accent: var(--accent);
+  --color-accent-pressed: var(--accent-pressed);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-text: var(--accent-text);
+
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  --font-condensed: var(--font-barlow-condensed), "Arial Narrow", sans-serif;
+
+  /* iOS type scale. Fixed rem, not fluid — product UI is read at a constant
+     viewing distance and clamp()-scaled headings only add noise. */
+  --text-large-title: 2.125rem; /* 34px */
+  --text-large-title--line-height: 2.5rem;
+  --text-title-1: 1.75rem;
+  --text-title-1--line-height: 2.125rem;
+  --text-title-2: 1.375rem;
+  --text-title-2--line-height: 1.75rem;
+  --text-title-3: 1.25rem;
+  --text-title-3--line-height: 1.5rem;
+  --text-body: 1.0625rem; /* 17px — iOS standard, deliberately larger than web */
+  --text-body--line-height: 1.375rem;
+  --text-subhead: 0.9375rem;
+  --text-subhead--line-height: 1.25rem;
+  --text-footnote: 0.8125rem;
+  --text-footnote--line-height: 1.125rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+
+  /* Desktop ceiling, so the app does not sprawl on a large monitor. */
+  --container-content: 87.5rem; /* 1400px */
+
+  --radius-card: 0.75rem; /* 12px grouped inset list */
+  --radius-sheet: 1.25rem;
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  /* Interactive rows are pressed, not hovered. Keyboard focus stays visible. */
+  :focus-visible {
+    outline: 2px solid var(--accent-text);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--accent-subtle);
+  }
+
+  /* Numeric data lines up in columns or it is not data. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* Barlow Condensed, uppercase, tracked out — the label language of the
+     floor plans in public/floorplans. */
+  .section-header {
+    font-family: var(--font-barlow-condensed), "Arial Narrow", sans-serif;
+    font-size: var(--text-footnote);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+
+  /* IBM Plex Mono — timestamps, counts, T−offsets, prices, ABV figures. */
+  .data {
+    font-family: var(--font-plex-mono), ui-monospace, "SF Mono", Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+
+  /* Grouped inset list: hairlines start at the content inset and run to the
+     card edge, the way iOS Settings draws them. */
+  .list-card > * + * {
+    position: relative;
+  }
+
+  .list-card > * + *::before {
+    content: "";
+    position: absolute;
+    inset-inline: 1rem 0;
+    top: 0;
+    height: 1px;
+    background: var(--hairline);
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(1.5rem);
+    opacity: 0;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    transform: scale(0.97);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ───────────────────────────────────────────────────────────────────────────
+   Mirrored Drive documents. Long-form prose, so the measure is capped and the
+   type scale is closer to reading than to interface.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.reference-body {
+  max-width: 72ch;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  /* The beverage doc cites full City Liquor product URLs. An unbroken 60-character
+     token has nothing to wrap on and pushes the page sideways at 375px. */
+  overflow-wrap: anywhere;
+}
+
+.reference-body h1,
+.reference-body h2,
+.reference-body h3 {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  scroll-margin-top: 5rem;
+}
+
+.reference-body h1 {
+  font-size: var(--text-title-1);
+  margin: 2.5rem 0 1rem;
+}
+
+.reference-body h2 {
+  font-size: var(--text-title-3);
+  margin: 2rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.reference-body h3 {
+  font-size: var(--text-body);
+  color: var(--text-secondary);
+  margin: 1.5rem 0 0.5rem;
+}
+
+.reference-body p,
+.reference-body ul,
+.reference-body ol {
+  margin: 0.75rem 0;
+}
+
+.reference-body ul,
+.reference-body ol {
+  padding-left: 1.25rem;
+}
+
+.reference-body ul { list-style: disc; }
+.reference-body ol { list-style: decimal; }
+.reference-body li { margin: 0.25rem 0; }
+
+.reference-body strong { font-weight: 600; }
+.reference-body em { font-style: italic; }
+
+.reference-body a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.reference-body code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--surface-2);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.reference-body pre {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.reference-body pre code {
+  background: none;
+  padding: 0;
+}
+
+.reference-body blockquote {
+  border-left: 2px solid var(--hairline);
+  padding-left: 1rem;
+  color: var(--text-secondary);
+  margin: 1rem 0;
+}
+
+/* Wide tables scroll inside their own container; the page never does. */
+.reference-body > table,
+.reference-body table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: var(--text-subhead);
+}
+
+.reference-body th,
+.reference-body td {
+  border: 1px solid var(--hairline);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  min-width: 8rem;
+}
+
+.reference-body th {
+  background: var(--surface-2);
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: var(--text-footnote);
+}
+
+.reference-body hr {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  margin: 2rem 0;
+}
+
+.reference-body mark[data-find] {
+  background: var(--warn);
+  color: var(--bg);
+  border-radius: 2px;
+}
+
+.reference-body mark[data-find][data-active="1"] {
+  background: var(--accent-text);
+  outline: 2px solid var(--accent-text);
+  outline-offset: 1px;
+}
+
+/* A runbook inside a handover item: denser than a reference page, same rules. */
+.reference-body.runbook-body {
+  font-size: var(--text-subhead);
+  line-height: 1.5;
+}
+.reference-body.runbook-body ul,
+.reference-body.runbook-body ol {
+  padding-left: 1.25rem;
+}
