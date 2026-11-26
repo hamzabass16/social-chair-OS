@@ -1,7 +1,7 @@
 /**
  * The insights, against the example past event computed by hand.
  *
- * Halloween Night (T−0 on 17 October 2025), from `context/guestlists/halloween.csv`,
+ * Halloween Night (T−0 on 24 October 2025), from `context/guestlists/halloween.csv`,
  * counted directly from the file with a spreadsheet's arithmetic: 418 invites
  * over 176 submissions; by house day T−5 55, T−4 33, T−3 30, T−2 110, T−1
  * 123, T−0 67; by hour, 52 submissions between 8 PM and midnight; approved
@@ -36,7 +36,7 @@ const rows: ArrivalRow[] = parsed.guests.map((guest) => ({
   decidedAt: null,
   paymentConfirmedAt: null,
 }));
-const halloween: InsightEvent = { id: "halloween", name: "Halloween Night", date: "2025-10-17", approvalReliable: true, rows };
+const halloween: InsightEvent = { id: "halloween", name: "Halloween Night", date: "2025-10-24", approvalReliable: true, rows };
 
 // ── Timing ──
 const t = timing([halloween])!;

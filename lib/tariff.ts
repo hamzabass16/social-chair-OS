@@ -1,6 +1,6 @@
 /*
  * The standard ticket tariff, read from the Manual's Party Info: one bullet
- * per tier, "Girls: $5 CAD". New events copy it; each event keeps its own copy.
+ * per tier, "Girls: $5". New events copy it; each event keeps its own copy.
  * Pure; `npm run check:manual` covers it.
  */
 
@@ -23,7 +23,7 @@ export function parseTariff(markdown: string): TariffParse {
     tiers.push({ field, label: field === "girls" ? "Girls" : "Guys", unitPrice: Number(match[2]) });
   }
   const missing = (["girls", "guys"] as const).filter((field) => !tiers.some((tier) => tier.field === field));
-  if (missing.length) return { ok: false, reason: `Party Info no longer gives a price for ${missing.join(" or ")} (a line like "Girls: $5 CAD").` };
+  if (missing.length) return { ok: false, reason: `Party Info no longer gives a price for ${missing.join(" or ")} (a line like "Girls: $5").` };
   if (tiers.some((tier) => !(tier.unitPrice >= 0 && tier.unitPrice < 500))) return { ok: false, reason: "A ticket price in Party Info is outside any plausible range." };
   return { ok: true, tiers };
 }

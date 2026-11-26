@@ -97,7 +97,7 @@ function scaleAgainstBest(values: number[]) {
 }
 
 const money = (value: number) =>
-  `$${value.toLocaleString("en-CA", { maximumFractionDigits: 0 })}`;
+  `$${value.toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
 
 /**
  * Score everyone at once. The cohort is the argument, not a global, because

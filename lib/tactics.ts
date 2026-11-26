@@ -289,14 +289,14 @@ export function recordSentence(record: TypeRecord) {
 /* ── Formatting ── */
 
 export function formatNumber(value: number) {
-  return Math.abs(value) >= 100 ? Math.round(value).toLocaleString("en-CA") : String(Math.round(value * 100) / 100);
+  return Math.abs(value) >= 100 ? Math.round(value).toLocaleString("en-US") : String(Math.round(value * 100) / 100);
 }
 
 export function formatMetric(key: TargetMetric, value: number | null) {
   if (value === null) return "—";
   const shape = TARGET_METRICS[key].shape;
   if (shape === "ratio") return `${value.toFixed(2)}:1`;
-  if (shape === "money") return `$${Math.round(value).toLocaleString("en-CA")}`;
+  if (shape === "money") return `$${Math.round(value).toLocaleString("en-US")}`;
   return formatNumber(value);
 }
 

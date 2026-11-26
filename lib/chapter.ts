@@ -27,5 +27,16 @@ export const CHAPTER_NAME_ASCII = read("NEXT_PUBLIC_CHAPTER_NAME_ASCII", CHAPTER
 /** The role the app is for. */
 export const OPERATOR_ROLE = read("NEXT_PUBLIC_OPERATOR_ROLE", "Social Chair");
 
+/**
+ * An optional currency code printed after ticket prices, e.g. "CAD" gives
+ * "$5 CAD". Blank prints "$5". The app reads either back the same way.
+ */
+export const CURRENCY_CODE = read("NEXT_PUBLIC_CURRENCY_CODE", "");
+
+/** A ticket price as the Manual writes it: "$5", or "$5 CAD" with a code set. */
+export function formatTicketPrice(amount: number) {
+  return CURRENCY_CODE ? `$${amount} ${CURRENCY_CODE}` : `$${amount}`;
+}
+
 /** One line describing the app, for the manifest and the page description. */
 export const APP_DESCRIPTION = `Operations console for the ${CHAPTER_NAME} ${OPERATOR_ROLE}.`;

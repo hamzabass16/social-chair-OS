@@ -79,7 +79,7 @@ export function reportFlags(input: Pick<ReportInput, "stock" | "equipment" | "re
     if (short > 0.5) {
       const grain = PRODUCTS["grain-750"];
       const bottles = Math.ceil(short / (grain.volumeMl * grain.abv) - 1e-9);
-      flags.push(`Spirits: ${Math.round(short).toLocaleString("en-CA")} mL of alcohol short of a two-floor party (${batches} batches), about ${plural(bottles, "bottle")} of Grain spirit.`);
+      flags.push(`Spirits: ${Math.round(short).toLocaleString("en-US")} mL of alcohol short of a two-floor party (${batches} batches), about ${plural(bottles, "bottle")} of Grain spirit.`);
     }
   }
   const mixers = mixerBottles(batches);

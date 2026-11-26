@@ -187,8 +187,8 @@ export type Format = (typeof FORMATS)[number];
 export function formatResult(result: Result, format: Format) {
   if (result.value === null) return "—";
   if (format === "PERCENT") return `${(result.value * 100).toFixed(1).replace(/\.0$/, "")}%`;
-  if (format === "CURRENCY") return `$${result.value.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-  return Math.abs(result.value) >= 100 ? Math.round(result.value).toLocaleString("en-CA") : String(Math.round(result.value * 100) / 100);
+  if (format === "CURRENCY") return `$${result.value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  return Math.abs(result.value) >= 100 ? Math.round(result.value).toLocaleString("en-US") : String(Math.round(result.value * 100) / 100);
 }
 
 /**

@@ -70,12 +70,12 @@ type GuestDefault = {
   reset: string;
 };
 
-const count = (n: number) => Math.round(n).toLocaleString("en-CA");
+const count = (n: number) => Math.round(n).toLocaleString("en-US");
 const pct = (fraction: number, dp = 2) => `${(fraction * 100).toFixed(dp)}%`;
 const litres = (ml: number, dp = 2) => `${(ml / 1000).toFixed(dp)} L`;
 // A non-breaking space, so "401 mL" never splits across lines.
 const NBSP = String.fromCharCode(160);
-const mls = (ml: number) => `${Math.round(ml).toLocaleString("en-CA")}${NBSP}mL`;
+const mls = (ml: number) => `${Math.round(ml).toLocaleString("en-US")}${NBSP}mL`;
 const num = (text: string) => {
   const value = Number(text);
   return Number.isFinite(value) ? value : 0;

@@ -11,3 +11,5 @@ Every user-visible change adds a line here (see `AGENTS.md`).
   come from the environment, and the app ships with invented examples of every
   document (the Manual, the job lists, the Beverage doc, the guest lists and
   the floor plans) for a chapter to replace with its own.
+- Ticket prices print as "$5" unless the deployment sets a currency code,
+  such as CAD, in its environment.

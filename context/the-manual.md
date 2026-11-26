@@ -75,7 +75,7 @@ Record every event's format with its results: a one-floor night and a two-floor 
 * **Photos:** send guests the photo folder the day after, with a short feedback request.
 * **Party rules:** every guest sees the Party Info below before buying.
 
-*Kept in sync with the app. Keep one line per tier, as now: the tier, a colon, then its price in CAD.*
+*Kept in sync with the app. Keep one line per tier, as now: the tier, a colon, then its price.*
 
 **Party Info**
 
@@ -86,8 +86,8 @@ Record every event's format with its results: a one-floor night and a two-floor 
 
 **🎟️ TICKETS & ACCESS:** Your ticket includes coat check and priority entry.
 
-* **Girls:** $5 CAD
-* **Guys:** $15 CAD
+* **Girls:** $5
+* **Guys:** $15
 
 **House rules:** student ID at the door, every bag and coat checked, no outside drinks.
 

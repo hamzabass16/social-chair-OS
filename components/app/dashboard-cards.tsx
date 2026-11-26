@@ -72,7 +72,7 @@ import { cn } from "@/lib/utils";
 const tDate = (eventId: string, offset: number) =>
   `/timeline/${offsetSlug(offset)}?event=${eventId}` as Route;
 
-const money = (n: number) => `$${Math.round(n).toLocaleString("en-CA")}`;
+const money = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
 /** "2 d 4 h", "3 h 20 min", "12 min". */
@@ -717,7 +717,7 @@ export async function StockAndGear() {
           href={`/beverage?event=${next.id}#bulk` as Route}
           label="Spirit short"
           detail={plan.purchase ? `Buy ${plan.purchase.lines.map((line) => `${line.units} × ${line.product.name}`).join(", ")}` : undefined}
-          value={`${Math.round(plan.shortfallMl).toLocaleString("en-CA")} mL`}
+          value={`${Math.round(plan.shortfallMl).toLocaleString("en-US")} mL`}
         />,
       );
     }

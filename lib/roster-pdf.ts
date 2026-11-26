@@ -34,7 +34,7 @@ export type RosterPdfInput = ExportInput & {
   required: number;
 };
 
-/** `roster-halloween-2025-10-17.pdf` — sorts by event, obvious in a Downloads folder. */
+/** `roster-halloween-2025-10-24.pdf` — sorts by event, obvious in a Downloads folder. */
 export function rosterPdfFilename(input: {
   eventName: string;
   eventDate: string;

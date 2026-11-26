@@ -64,9 +64,9 @@ export function formatStock(quantity: number, item: ItemShape) {
   const q = Math.abs(quantity);
   const whole = Math.floor(q / item.unitSize);
   const rest = q - whole * item.unitSize;
-  const loose = item.unit === "ML" ? `${rest.toLocaleString("en-CA")} mL` : `${rest} loose`;
+  const loose = item.unit === "ML" ? `${rest.toLocaleString("en-US")} mL` : `${rest} loose`;
 
-  if (item.unitSize === 1) return `${sign}${whole.toLocaleString("en-CA")} ${plural(item.purchaseUnit, whole)}`;
+  if (item.unitSize === 1) return `${sign}${whole.toLocaleString("en-US")} ${plural(item.purchaseUnit, whole)}`;
   if (whole === 0 && rest === 0) return `0 ${plural(item.purchaseUnit, 0)}`;
   if (rest === 0) return `${sign}${whole} ${plural(item.purchaseUnit, whole)}`;
   if (whole === 0) return `${sign}${loose}`;

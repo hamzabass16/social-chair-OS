@@ -30,8 +30,8 @@ import { houseDay } from "@/lib/timeline";
 export const metadata = { title: "Analytics" };
 
 const pct = (v: number | null) => (v === null ? "—" : `${Math.round(v * 100)}%`);
-const money = (v: number | null) => (v === null ? "—" : `$${Math.round(v).toLocaleString("en-CA")}`);
-const count = (v: number | null) => (v === null ? "—" : Math.round(v).toLocaleString("en-CA"));
+const money = (v: number | null) => (v === null ? "—" : `$${Math.round(v).toLocaleString("en-US")}`);
+const count = (v: number | null) => (v === null ? "—" : Math.round(v).toLocaleString("en-US"));
 const ratio = (v: number | null) => (v === null ? "—" : `${v.toFixed(2)} : 1`);
 const month = (date: string) => format(parseISO(date), "MMM yyyy");
 

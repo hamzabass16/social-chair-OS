@@ -13,7 +13,7 @@ export const SYNC_NOTES: Record<"job-posts" | "calendar" | "beverage" | "tariff"
   "beverage":
     "Kept in sync with the app. Keep the City Liquor table's column headers — Product, Size, ABV, Price — and word the Spirits Direct sentences as they are now: the price per bottle, the bottle deposit, the sales tax, the one-bottle shipped price and the shipping protection.",
   "tariff":
-    "Kept in sync with the app. Keep one line per tier, as now: the tier, a colon, then its price in CAD.",
+    "Kept in sync with the app. Keep one line per tier, as now: the tier, a colon, then its price.",
 };
 
 /**

@@ -694,7 +694,7 @@ brothers are learning the posts.
 Messenger group chat. Messenger strips markdown and renders tables as garbage, so:
 
 ```
-HALLOWEEN NIGHT — Fri 17 Oct
+HALLOWEEN NIGHT — Fri 24 Oct
 Shift 1: 10:00–11:30 | Shift 2: 11:30–1:00
 
 — DOOR —

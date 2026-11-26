@@ -3,6 +3,7 @@ import "server-only";
 import { and, asc, eq, isNull } from "drizzle-orm";
 
 import { parseAnnualCalendar } from "@/lib/annual-calendar";
+import { formatTicketPrice } from "@/lib/chapter";
 import { parseBeverageDoc } from "@/lib/beverage-doc";
 import { DEFAULT_FACTS, PRODUCTS, type BeverageFacts, type ProductId } from "@/lib/beverage";
 import { db } from "@/lib/db";
@@ -295,7 +296,7 @@ const tariff: Dataset = {
   },
   keyOf: (fields) => (/^girl/i.test(String(fields.label)) ? "girls" : "guys"),
   describe: (item) => `${item.fields.label} ticket`,
-  paste: (item) => `${item.fields.label}: $${Number(item.fields.unitPrice)} CAD`,
+  paste: (item) => `${item.fields.label}: ${formatTicketPrice(Number(item.fields.unitPrice))}`,
 };
 
 export const DATASETS: Dataset[] = [jobPosts, calendar, beverage, tariff];

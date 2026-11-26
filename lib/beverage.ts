@@ -810,7 +810,7 @@ export function spiritForTarget(targetAbv: number, totalMl: number, spiritAbv: n
 /* ── Formatting shared with the page ─────────────────────────────────────── */
 
 export function money(value: number): string {
-  return `$${value.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  return `$${value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 }
 
 /**

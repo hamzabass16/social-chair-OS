@@ -143,7 +143,7 @@ export function validateBeverageSync(next: string): { ok: true } | { ok: false; 
   return parsed.ok ? { ok: true } : parsed;
 }
 
-const dollars = (n: number) => `$${n.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const dollars = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 /**
  * The doc's own derived figures, recomputed from its prices. Each one it no

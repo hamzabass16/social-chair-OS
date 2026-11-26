@@ -459,7 +459,7 @@ function Figure({ label, cell, money }: { label: string; cell: { value: number |
       <dt className="text-subhead text-text-secondary">{label}</dt>
       <dd className="data flex items-center gap-1.5 text-subhead">
         {cell.flagged ? <TriangleAlert className="size-3.5 text-warn" aria-label="Flagged" /> : null}
-        {cell.value === null ? "—" : money ? `$${Math.round(cell.value).toLocaleString("en-CA")}` : cell.value.toLocaleString("en-CA")}
+        {cell.value === null ? "—" : money ? `$${Math.round(cell.value).toLocaleString("en-US")}` : cell.value.toLocaleString("en-US")}
       </dd>
     </div>
   );

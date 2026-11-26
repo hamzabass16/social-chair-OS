@@ -175,7 +175,7 @@ function TacticCard({
 }) {
   const meta = [
     `For ${TARGETS[tactic.target].toLowerCase()}`,
-    tactic.cap !== null ? `cap ${tactic.cap.toLocaleString("en-CA")}` : null,
+    tactic.cap !== null ? `cap ${tactic.cap.toLocaleString("en-US")}` : null,
     tactic.windowEndsAt ? `until ${houseTime(tactic.windowEndsAt, "EEE d MMM, h:mm a")}` : null,
     tactic.announcedOn ? `announced ${houseTime(`${tactic.announcedOn}T12:00:00`, "d MMM")}${tactic.announcedVia ? ` via ${tactic.announcedVia}` : ""}` : null,
     tactic.costPerUse !== null ? `${money(tactic.costPerUse)} per use` : null,

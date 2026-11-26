@@ -62,7 +62,7 @@ async function termFigures(termId: string | null) {
   if (events === 0) return null;
   return {
     basis: `${events} clean event${events === 1 ? "" : "s"}`,
-    "Approved revenue per party": `$${Math.round(funnel.revenue / events).toLocaleString("en-CA")}`,
+    "Approved revenue per party": `$${Math.round(funnel.revenue / events).toLocaleString("en-US")}`,
     "Conversion, submitted to paid":
       funnel.submitted > 0 ? `${Math.round((funnel.paid / funnel.submitted) * 100)}%` : null,
   } as Record<string, string | null>;
@@ -168,7 +168,7 @@ export async function loadBrainstormContext(termId: string, termLabel: string, p
       funnel && clean > 0
         ? {
             basis: `${clean} clean event${clean === 1 ? "" : "s"}`,
-            revenue: `$${Math.round(funnel.revenue / clean).toLocaleString("en-CA")}`,
+            revenue: `$${Math.round(funnel.revenue / clean).toLocaleString("en-US")}`,
             conversion: funnel.submitted > 0 ? `${Math.round((funnel.paid / funnel.submitted) * 100)}%` : null,
             approval: funnel.submitted > 0 ? `${Math.round((funnel.approved / funnel.submitted) * 100)}%` : null,
           }

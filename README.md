@@ -25,6 +25,7 @@ house or chapter is in this repository. Replace them with your own (see
    | `NEXT_PUBLIC_CHAPTER_NAME_ASCII` | `Sigma Chi, Example Chapter` | PDF headers (Helvetica cannot draw Greek) |
    | `NEXT_PUBLIC_OPERATOR_ROLE` | `Social Chair` | The role the app is for |
    | `NEXT_PUBLIC_HOUSE_TIME_ZONE` | `America/Chicago` | Every date, deadline and T-date. Default `America/New_York` |
+   | `NEXT_PUBLIC_CURRENCY_CODE` | `CAD` | Optional code after ticket prices ("$5 CAD"). Default none ("$5") |
 
 2. **Write your Manual.** `context/the-manual.md` is the example. Keep its
    headings and the column headers of its tables (job posts, calendar, Party
