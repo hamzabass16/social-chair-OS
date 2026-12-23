@@ -1,18 +1,94 @@
 # Social OS
 
-An operations console for a fraternity chapter's Social Chair: events and their
-two-week runway, the job roster and its Messenger export, guest-list triage and
-the unpaid list, door figures, beverage maths, equipment and stock, analytics,
-and a handover checklist so the next chair inherits the job rather than
-rebuilding it. One deployment serves one chapter.
+**The whole job of a fraternity Social Chair in one app, so the next chair inherits it instead of rebuilding it.**
 
-It replaces the Google Doc, the Docs of tables, the response spreadsheets, and the manual re-derivation of the same fifteen-day schedule
-before every event.
+Every year the job changes hands, and what the last chair knew sits in long
+documents, spreadsheets and a group chat. Social OS turns that into a working
+system: a two-week plan for every event, who works which post, who is on the
+guest list, what to check before the doors open, and a handover checklist for
+the next chair.
+
+Free and open source (MIT). One copy serves one chapter.
+
+```mermaid
+flowchart LR
+  A["14 days before<br/>Stock and equipment"] --> B["7 days before<br/>Guest list"]
+  B --> C["2 days before<br/>Who works which post"]
+  C --> D["On the night<br/>Safety checks"]
+  D --> E["After<br/>Results and lessons"]
+  E --> F["End of term<br/>Handover to the next chair"]
+```
+
+## What it does
+
+| The problem | What the app does |
+| :-- | :-- |
+| The plan is rebuilt for every event | Builds a dated two-week timeline from the chapter's own manual |
+| Hundreds of guest submissions to read | Flags duplicates, junk and price mismatches, and groups the rest for quick decisions |
+| Filling every post on the night | Assigns people to posts and shifts, then exports the list to the group chat or a PDF |
+| Safety checks live in someone's head | A pre-doors checklist, with who did each check |
+| No one knows if the last event worked | Compares events side by side and says which figures to distrust |
+| The chair graduates and the knowledge goes | A handover checklist, an in-app guide and a record of every change to the rules |
+
+The full list is under [What is built](#what-is-built).
+
+## Before you use it
+
+- **Setup needs some technical comfort.** You create free accounts with Neon,
+  Google Cloud and Vercel, and follow [First run](#first-run). There is no
+  hosted version to sign up for.
+- **Your organisation's rules come first.** The beverage and pricing documents
+  in `context/` are invented test data that prove the arithmetic. They are not
+  advice, and they do not follow every organisation's policy. For example,
+  members of the North American Interfraternity Conference
+  [do not allow alcohol above 15% ABV](https://nicfraternity.org/policy-prohibiting-alcohol-above-15-abv/)
+  unless a licensed third-party vendor serves it. Replace them with documents
+  that meet your national, campus and local rules.
+- **Guest lists are personal data.** Keep your copy private and give access
+  only to the people who run the event.
 
 **Everything in `context/` is an invented example**: the Manual, the beverage
-spec, the job lists, The Greens and the four demo guest lists. No real person,
-house or chapter is in this repository. Replace them with your own (see
+spec, the job lists, The Greens and the four demo guest lists. They contain no
+real member, guest, house or chapter. Replace them with your own (see
 *Make it yours* below).
+
+## How it is built
+
+Next.js 16, TypeScript, Postgres and Drizzle, with Google sign-in limited to
+the people you allow. Three choices worth a look if you are reading the code:
+
+- **The manual is the source of truth.** The app reads the chapter's own
+  document, shows every difference between the two, and never overwrites either
+  one silently ([`lib/sync-engine.ts`](lib/sync-engine.ts)).
+- **Every figure says how far to trust it.** Totals name the events they cover,
+  and flagged figures are never added up ([`lib/insights.ts`](lib/insights.ts)).
+- **The rules are tested.** `npm run verify` runs the check scripts, a build,
+  and every page in a real browser at phone and laptop width
+  ([`scripts/verify.ts`](scripts/verify.ts)).
+
+## Who made it
+
+Social OS was created by **Hamza Bassatne**
+([@hamzabass16](https://github.com/hamzabass16)), a former Social Chair, who
+designed it, wrote the specifications and reviewed the work. The code was
+written with Claude Code. [`context/SPEC.md`](context/SPEC.md) is the
+specification it was built from.
+
+Found a problem or have an idea? Open an
+[issue](https://github.com/hamzabass16/social-chair-os/issues).
+
+## Contents
+
+[Make it yours](#make-it-yours) ·
+[What is built](#what-is-built) ·
+[Stack](#stack) ·
+[First run](#first-run) ·
+[Deploying to Vercel](#deploying-to-vercel) ·
+[Working on the code](#working-on-the-code) ·
+[Handing over](#handing-over-to-the-next-social-chair) ·
+[Commands](#commands) ·
+[Notes](#notes) ·
+[License](#license)
 
 ## Make it yours
 
@@ -104,7 +180,7 @@ non-developer chair through setting one up.
   and one red-to-green state on the dashboard on the night
 - Analytics, this term or all time: the conversion funnel as the hero (submitted,
   approved, paid, attended), every event side by side with flags in the cell,
-  the inviter leaderboard, girl-to-guy event by event, and the operational
+  the inviter leaderboard, the guest mix event by event, and the operational
   figures. Each total says which events it covers; flagged figures are never
   summed
 - Dashboard: what to know about the next party right now. A calendar of every
